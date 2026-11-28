@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+scipy
+pillow
+tensorboard
+moviepy
+tensorflow-cpu
+tensorflow-datasets
